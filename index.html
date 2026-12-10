@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NearVibe — find your vibe nearby</title>
+  <link rel="icon" href="img/favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <a href="#" class="logo">
+      <img src="img/logo.svg" alt="Logo">
+      <span>Near<b>Vibe</b></span>
+    </a>
+
+    <form class="search" id="searchForm">
+      <img src="img/search.svg" alt="">
+      <input type="text" id="searchInput" placeholder="Search a city or address…" autocomplete="off">
+      <button type="submit">Go</button>
+      <ul class="suggestions" id="suggestions" hidden></ul>
+    </form>
+
+    <button class="locate-button" id="locateButton">
+      <img src="img/locate.svg" alt="">
+      <span>Where am I?</span>
+    </button>
+  </header>
+
+  <main class="layout">
+    <aside class="panel">
+      <div class="place-now">
+        <p class="label">You are here</p>
+        <h1 id="placeName">Finding you…</h1>
+        <p class="coords" id="coords"></p>
+      </div>
+
+      <div class="tabs">
+        <button class="tab active" id="nearbyTab">Nearby</button>
+        <button class="tab" id="savedTab">Saved <span class="count" id="savedCount">0</span></button>
+      </div>
+
+      <div id="nearbyBlock">
+        <p class="label">Pick your vibe</p>
+        <div class="vibes" id="vibes">
+          <button class="vibe active" data-vibe="chill">☕ Chill</button>
+          <button class="vibe" data-vibe="outdoor">🌳 Outdoor</button>
+          <button class="vibe" data-vibe="culture">🎨 Culture</button>
+          <button class="vibe" data-vibe="food">🍔 Food</button>
+          <button class="vibe" data-vibe="night">🌙 Night</button>
+        </div>
+
+        <div class="radius">
+          <p class="label">Radius</p>
+          <select id="radiusSelect">
+            <option value="500">500 m</option>
+            <option value="1000" selected>1 km</option>
+            <option value="2000">2 km</option>
+            <option value="5000">5 km</option>
+          </select>
+        </div>
+
+        <p class="result-info" id="resultInfo"></p>
+      </div>
+
+      <div id="savedBlock" hidden>
+        <p class="result-info">Your saved places and plans. Add a note to remember why.</p>
+      </div>
+      <div class="message" id="message" hidden>
+        <img src="img/empty.svg" alt="">
+        <h3 id="messageTitle"></h3>
+        <p id="messageText"></p>
+      </div>
+
+      <ul class="list" id="list"></ul>
+    </aside>
+
+    <section class="map-wrap">
+      <div id="map"></div>
+    </section>
+  </main>
+  
+  <footer class="footer">
+    <p>Made by Aisha Orozbekova</p>
+    <p>Data: OpenStreetMap · Overpass API · Nominatim</p>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

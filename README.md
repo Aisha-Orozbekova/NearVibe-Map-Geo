@@ -6,7 +6,7 @@
 
 * Посмотреть сайт: [aisha-orozbekova.github.io/NearVibe](https://aisha-orozbekova.github.io/NearVibe/)
 * Посмотреть макет: [https://www.figma.com/design/a0xZMgloMeA5OV0CGBVPCy/NearVibe---Places-Nearby--Desktop---Mobile-?node-id=0-1&t=8DUyCVw1bgaoHWZr-1](https://www.figma.com/design/a0xZMgloMeA5OV0CGBVPCy/NearVibe---Places-Nearby--Desktop---Mobile-?node-id=0-1&t=8DUyCVw1bgaoHWZr-1)
-* Презентация: `<ссылка на Google Drive>`
+* Презентация: [https://drive.google.com/file/d/10DB5fgzM_kK6223-bI7dyuxJ_S9j9-Tl/view?usp=sharing] (https://drive.google.com/file/d/10DB5fgzM_kK6223-bI7dyuxJ_S9j9-Tl/view?usp=sharing)
 
 ## 🛠 Технологии
 
